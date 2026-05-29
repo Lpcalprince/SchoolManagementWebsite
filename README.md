@@ -1,0 +1,2 @@
+# SchoolManagementWebsite
+School_website_AI
